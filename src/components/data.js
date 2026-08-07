@@ -20,4 +20,11 @@ export const projectData = [
         'A complete data engineering pipeline project that fetches weather data in real-time for cities in the Philippines and stores it in Microsoft SQL server.',
       gitHubLink: 'https://github.com/CarlosDwain/Real-Time-Weather-Data-Pipeline-for-Philippine-Cities',
     },
+    {
+      id: 4,
+      title: 'Electric Meter Tracker',
+      description:
+        'An automated, zero-cost system for tracking and analyzing electricity consumption (kWh) using a Telegram Bot and Google Workspace.',
+      gitHubLink: 'https://github.com/CarlosDwain/electric-meter',
+    },
   ];
