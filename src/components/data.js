@@ -28,3 +28,26 @@ export const projectData = [
       gitHubLink: 'https://github.com/CarlosDwain/electric-meter',
     },
   ];
+
+export const workHistoryData = [
+  {
+    id: 1,
+    company: 'Company Name Placeholder',
+    position: 'Job Title Placeholder',
+    dates: 'Nov 2025 - Jun 2026',
+    location: 'Location Placeholder',
+    description:
+      'Add a brief description of your responsibilities and achievements in this role.',
+    link: '',
+  },
+  {
+    id: 2,
+    company: 'Company Name Placeholder',
+    position: 'Job Title Placeholder',
+    dates: 'Jun 2026 - Present',
+    location: 'Location Placeholder',
+    description:
+      'Add a brief description of your responsibilities and achievements in this role.',
+    link: '',
+  },
+];

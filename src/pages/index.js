@@ -19,6 +19,7 @@ import Hero from '@/components/Hero';
 	import Skills from '@/components/Skills';
 	import Projects from '@/components/Projects';
 	import Contact from '@/components/Contact';
+	import WorkHistory from '@/components/WorkHistory';
 
 	import Head from 'next/head';
 
@@ -34,6 +35,7 @@ import Hero from '@/components/Hero';
 		  <div>
 			<Hero />
 			<About />
+			<WorkHistory />
 			<Skills />
 			<Projects />
 			<Contact />
