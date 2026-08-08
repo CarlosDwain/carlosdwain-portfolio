@@ -32,22 +32,23 @@ export const projectData = [
 export const workHistoryData = [
   {
     id: 1,
-    company: 'Company Name Placeholder',
-    position: 'Job Title Placeholder',
-    dates: 'Nov 2025 - Jun 2026',
-    location: 'Location Placeholder',
-    description:
-      'Add a brief description of your responsibilities and achievements in this role.',
-    link: '',
+    position: 'AI/ML Computational Science Analyst',
+    dates: 'Jun 2026 - Present',
+    location: 'Uptown Tower 3, BGC, Taguig City, Philippines',
+    current: true,
+    highlights: [
+      'Create data pipelines for client projects, including data collection, cleaning, and preprocessing.',
+      'Partnered with cross-functional teams to deliver data-driven business solutions.',
+    ],
   },
   {
     id: 2,
-    company: 'Company Name Placeholder',
-    position: 'Job Title Placeholder',
-    dates: 'Jun 2026 - Present',
-    location: 'Location Placeholder',
-    description:
-      'Add a brief description of your responsibilities and achievements in this role.',
-    link: '',
+    position: 'Software Engineer',
+    dates: 'Nov 2025 - Jun 2026',
+    location: 'Hanston Square Building, Ortigas Center, Pasig City, Philippines',
+    highlights: [
+      'Built backend APIs and integrated them with frontend applications for seamless user experiences.',
+      'Performed stress testing and optimization of applications to ensure high performance and scalability.',
+    ],
   },
 ];

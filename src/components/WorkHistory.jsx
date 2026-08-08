@@ -2,29 +2,39 @@ import { workHistoryData } from './data.js';
 
 const WorkHistory = () => {
   return (
-    <div className="work-history-container">
-      <h2>Work History</h2>
-      <div className="work-history-grid">
+    <section className="work-history-container">
+      <div className="work-history-header">
+        <div>
+          <h2 className="section-title">Timeline</h2>
+          <p className="section-copy">
+            A personal timeline of experience, from early engineering work to my current AI/ML role.
+          </p>
+        </div>
+      </div>
+      <div className="timeline">
         {workHistoryData.map((role) => (
-          <div className="work-history-card" key={role.id}>
-            <div className="work-history-card-header">
-              <div>
-                <h3>{role.position}</h3>
-                <p className="company-name">{role.company}</p>
+          <div className="timeline-item" key={role.id}>
+            <div className="timeline-dot" />
+            <article className={`timeline-card ${role.current ? 'current' : ''}`}>
+              <div className="timeline-card-top">
+                <div>
+                  <h3>{role.position}</h3>
+                  <p className="location">{role.location}</p>
+                </div>
+                <span className="role-dates">{role.dates}</span>
               </div>
-              <span className="role-dates">{role.dates}</span>
-            </div>
-            <p className="location">{role.location}</p>
-            <p className="role-description">{role.description}</p>
-            {role.link && (
-              <a href={role.link} target="_blank" rel="noopener noreferrer" className="work-history-link">
-                View company / role
-              </a>
-            )}
+              {role.highlights?.length > 0 && (
+                <ul className="timeline-highlights">
+                  {role.highlights.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
+              )}
+            </article>
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 
