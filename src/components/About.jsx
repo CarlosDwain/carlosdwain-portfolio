@@ -17,7 +17,7 @@ const About = () => {
           </p>
           <p>
           To deepen my understanding of data, I pursued certifications like the Huawei Certified ICT Associate – Artificial Intelligence (HCIA-AI) and completed multiple online courses on Coursera. 
-          I’m currently following the Data Engineering track on DataCamp to expand my skills in building scalable, data-driven systems.
+          I'm currently working as an AI/ML Computational Science Analyst, where I apply my skills in data pipelines, and analytics to real-world problems.
           </p>
           <p>
           Whether it's unlocking insights from data or diving into the physics of nanoscale devices, I find energy in solving complex problems. 
